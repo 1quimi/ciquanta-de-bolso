@@ -51,7 +51,13 @@ Todos os números estão em [`resultados/resultados.json`](resultados/resultados
 
 ### Instalação
 
-Requer Python 3.9 ou mais novo.
+Requer Python 3.9 ou mais novo. Para só usar o simulador:
+
+```bash
+pip install "ciquanta-de-bolso[graficos] @ git+https://github.com/1quimi/ciquanta-de-bolso"
+```
+
+Para mexer no código:
 
 ```bash
 git clone https://github.com/1quimi/ciquanta-de-bolso.git

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ciquanta-de-bolso"
+version = "0.1.0"
+description = "Simulador e projeto aberto de um computador quântico portátil de 2 qubits com centro NV em diamante"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "André Mourão (1quimi)" }]
+keywords = ["computação quântica", "quantum computing", "NV center", "diamante", "simulação", "educação"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Natural Language :: Portuguese (Brazilian)",
+]
+dependencies = ["numpy>=1.22", "scipy>=1.8"]
+
+[project.optional-dependencies]
+graficos = ["matplotlib>=3.5"]
+dev = ["pytest>=7", "matplotlib>=3.5"]
+
+[project.urls]
+Repositorio = "https://github.com/1quimi/ciquanta-de-bolso"
+
+[project.scripts]
+ciquanta = "ciquanta.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
